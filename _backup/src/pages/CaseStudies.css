@@ -1,0 +1,414 @@
+/* ============================================
+   Case Studies Page - Professional Design
+   ============================================ */
+
+/* Page Hero - Light Mode */
+.case-studies-page .page-hero {
+  position: relative;
+  padding: 160px 0 100px;
+  background: linear-gradient(135deg, #ffffff 0%, #f0f9ff 50%, #e0f2fe 100%);
+  overflow: hidden;
+}
+
+.case-studies-page .page-hero-bg {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+}
+
+.case-studies-page .page-hero-grid {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-image: 
+    linear-gradient(rgba(59, 130, 246, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(59, 130, 246, 0.06) 1px, transparent 1px);
+  background-size: 60px 60px;
+  mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black 40%, transparent 100%);
+}
+
+.case-studies-page .page-hero-glow {
+  position: absolute;
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.2) 0%, transparent 70%);
+  top: -150px; right: -100px;
+  border-radius: 50%;
+  filter: blur(80px);
+}
+
+.case-studies-page .page-hero-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.case-studies-page .page-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(59, 130, 246, 0.08);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  color: var(--accent);
+  padding: 10px 24px;
+  border-radius: 100px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.case-studies-page .page-title {
+  font-size: clamp(2.5rem, 6vw, 3.5rem);
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 1.25rem;
+}
+
+.case-studies-page .page-subtitle {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  color: var(--gray-600);
+  line-height: 1.8;
+}
+
+/* Stats Bar */
+.case-studies-page .stats-bar {
+  background: var(--white);
+  padding: 48px 0;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.case-studies-page .stats-bar-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+@media (min-width: 768px) {
+  .case-studies-page .stats-bar-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+  }
+}
+
+.case-studies-page .stats-bar-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.case-studies-page .stats-bar-icon {
+  width: 52px; height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, rgba(99, 102, 241, 0.1) 100%);
+  border-radius: 14px;
+  flex-shrink: 0;
+}
+
+.case-studies-page .stats-bar-icon svg {
+  width: 24px; height: 24px;
+  color: var(--accent);
+}
+
+.case-studies-page .stats-bar-number {
+  display: block;
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--primary);
+  font-family: var(--font-display);
+}
+
+.case-studies-page .stats-bar-label {
+  font-size: 0.875rem;
+  color: var(--gray-500);
+  font-weight: 500;
+}
+
+/* Case Studies Content */
+.case-studies-content {
+  background: var(--white);
+}
+
+.case-study-card {
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  border-radius: 28px;
+  padding: 48px;
+  margin-bottom: 40px;
+  border: 1px solid var(--gray-200);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@media (max-width: 640px) {
+  .case-study-card {
+    padding: 28px 20px;
+  }
+}
+
+.case-study-card:hover {
+  background: var(--white);
+  box-shadow: 0 20px 60px rgba(59, 130, 246, 0.1);
+}
+
+.case-study-blue:hover { border-color: #3b82f6; }
+.case-study-green:hover { border-color: #10b981; }
+.case-study-purple:hover { border-color: #8b5cf6; }
+
+.case-study-header {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 2.5rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+@media (min-width: 640px) {
+  .case-study-header {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 24px;
+  }
+}
+
+.case-icon {
+  width: 68px; height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--white);
+  border-radius: 18px;
+  border: 1px solid var(--gray-200);
+  flex-shrink: 0;
+}
+
+.case-icon svg {
+  width: 32px; height: 32px;
+  color: var(--accent);
+}
+
+.case-study-blue .case-icon svg { color: #3b82f6; }
+.case-study-green .case-icon svg { color: #10b981; }
+.case-study-purple .case-icon svg { color: #8b5cf6; }
+
+.case-industry {
+  display: inline-block;
+  padding: 6px 14px;
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, rgba(99, 102, 241, 0.1) 100%);
+  color: var(--accent);
+  border-radius: 8px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.75rem;
+}
+
+.case-meta h2 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}
+
+.case-subtitle {
+  font-size: 1.0625rem;
+  color: var(--gray-500);
+}
+
+.case-study-body {
+  display: grid;
+  gap: 2rem;
+}
+
+.case-section h3 {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--gray-400);
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.case-section p {
+  font-size: 1.0625rem;
+  line-height: 1.8;
+  color: var(--gray-600);
+}
+
+.case-results h3 {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--gray-400);
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 640px) {
+  .results-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+}
+
+.result-item {
+  background: var(--white);
+  padding: 28px;
+  border-radius: 18px;
+  text-align: center;
+  border: 1px solid var(--gray-200);
+}
+
+.result-metric {
+  display: block;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-indigo) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 0.25rem;
+  font-family: var(--font-display);
+}
+
+.result-label {
+  font-size: 0.9375rem;
+  color: var(--gray-500);
+  font-weight: 600;
+}
+
+.case-testimonial {
+  background: var(--white);
+  padding: 36px;
+  border-radius: 20px;
+  border: 1px solid var(--gray-200);
+  position: relative;
+  margin-top: 1rem;
+}
+
+@media (max-width: 640px) {
+  .case-testimonial {
+    padding: 28px 20px;
+  }
+}
+
+.quote-icon {
+  font-size: 5rem;
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.15) 0%, rgba(99, 102, 241, 0.15) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  position: absolute;
+  top: 16px; left: 24px;
+  font-family: Georgia, serif;
+  line-height: 1;
+}
+
+@media (max-width: 640px) {
+  .quote-icon {
+    position: static;
+    font-size: 3rem;
+    margin-bottom: -16px;
+  }
+}
+
+.testimonial-text {
+  font-size: 1.125rem;
+  font-style: italic;
+  line-height: 1.8;
+  color: var(--gray-700);
+  margin-bottom: 1.5rem;
+  padding-left: 48px;
+}
+
+@media (max-width: 640px) {
+  .testimonial-text {
+    padding-left: 0;
+    font-size: 1rem;
+  }
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-left: 48px;
+}
+
+@media (max-width: 640px) {
+  .testimonial-author {
+    padding-left: 0;
+  }
+}
+
+.author-avatar {
+  width: 44px; height: 44px;
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.2) 0%, rgba(99, 102, 241, 0.2) 100%);
+  border-radius: 50%;
+}
+
+.testimonial-author span {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+/* CTA Section */
+.case-studies-page .cta-section {
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  padding: 80px 0;
+}
+
+.case-studies-page .cta-box {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+  padding: 60px;
+  border-radius: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 32px;
+}
+
+@media (min-width: 768px) {
+  .case-studies-page .cta-box {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+}
+
+@media (max-width: 640px) {
+  .case-studies-page .cta-box {
+    padding: 40px 24px;
+  }
+}
+
+.case-studies-page .cta-box h2 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 0.5rem;
+}
+
+.case-studies-page .cta-box p {
+  font-size: 1.0625rem;
+  color: var(--gray-400);
+}
+
+.case-studies-page .btn-lg {
+  padding: 18px 36px;
+  font-size: 1rem;
+}
+
+.case-studies-page .btn-lg svg {
+  width: 18px; height: 18px;
+}

@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base Styles */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply font-sans text-gray-700 bg-white antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold text-navy-900;
+  }
+}
+
+/* Component Styles */
+@layer components {
+  .container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  .section {
+    @apply py-16 md:py-24;
+  }
+  
+  .section-alt {
+    @apply bg-gray-50;
+  }
+  
+  /* Button Styles */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 font-semibold rounded-lg transition-all duration-200;
+  }
+  
+  .btn-primary {
+    @apply bg-primary-500 text-white hover:bg-primary-600 shadow-lg shadow-primary-500/25 hover:shadow-xl hover:shadow-primary-500/30;
+  }
+  
+  .btn-secondary {
+    @apply bg-white text-primary-500 border-2 border-primary-500 hover:bg-primary-50;
+  }
+  
+  .btn-outline {
+    @apply bg-transparent text-white border-2 border-white hover:bg-white hover:text-primary-500;
+  }
+  
+  .btn-lg {
+    @apply px-8 py-4 text-lg;
+  }
+  
+  /* Card Styles */
+  .card {
+    @apply bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300;
+  }
+  
+  .card-hover {
+    @apply hover:-translate-y-1 transition-all duration-300;
+  }
+  
+  /* Section Headers */
+  .section-tag {
+    @apply inline-block text-primary-500 font-semibold text-sm uppercase tracking-wider mb-3;
+  }
+  
+  .section-title {
+    @apply text-3xl md:text-4xl font-bold text-navy-900 mb-4;
+  }
+  
+  .section-subtitle {
+    @apply text-lg text-gray-600 max-w-2xl;
+  }
+  
+  /* Link Styles */
+  .link {
+    @apply text-primary-500 hover:text-primary-600 font-medium transition-colors;
+  }
+  
+  /* Form Styles */
+  .form-input {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition-all;
+  }
+  
+  .form-label {
+    @apply block text-sm font-medium text-gray-700 mb-1;
+  }
+}
+
+/* Utility Styles */
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary-500 to-primary-700 bg-clip-text text-transparent;
+  }
+  
+  .bg-gradient-primary {
+    @apply bg-gradient-to-r from-primary-500 to-primary-700;
+  }
+  
+  .bg-gradient-dark {
+    @apply bg-gradient-to-br from-navy-800 to-navy-900;
+  }
+}
+
+/* Swiper Customization */
+.swiper-pagination-bullet {
+  @apply bg-white/50 opacity-100;
+}
+
+.swiper-pagination-bullet-active {
+  @apply bg-white w-8 rounded-full;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+  @apply text-white;
+}
+
+.swiper-button-prev::after,
+.swiper-button-next::after {
+  @apply text-2xl;
+}
